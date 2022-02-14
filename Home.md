@@ -1,4 +1,4 @@
-# Sustentación del parcial
+# Sustentación de la evaluación
 ## Realizada por: Maria Paula Anacona Narvaez
 
 ***
